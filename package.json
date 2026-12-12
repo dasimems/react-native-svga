@@ -38,7 +38,7 @@
     "example": "npm --workspace=react-native-svga-example exec --",
     "clean": "del-cli lib",
     "prepare": "bob build && node scripts/copy-nitrogen-assets.js",
-    "nitrogen": "nitrogen",
+    "nitrogen": "nitrogen && node scripts/patch-generated.js",
     "typecheck": "tsc",
     "lint": "eslint \"**/*.{js,ts,tsx}\"",
     "test": "jest",
